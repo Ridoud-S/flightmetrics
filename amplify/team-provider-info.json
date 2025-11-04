@@ -1,0 +1,23 @@
+{
+  "dev": {
+    "awscloudformation": {
+      "AuthRoleName": "amplify-flightmetrics-dev-4f877-authRole",
+      "UnauthRoleArn": "arn:aws:iam::714338498966:role/amplify-flightmetrics-dev-4f877-unauthRole",
+      "AuthRoleArn": "arn:aws:iam::714338498966:role/amplify-flightmetrics-dev-4f877-authRole",
+      "Region": "us-east-1",
+      "DeploymentBucketName": "amplify-flightmetrics-dev-4f877-deployment",
+      "UnauthRoleName": "amplify-flightmetrics-dev-4f877-unauthRole",
+      "StackName": "amplify-flightmetrics-dev-4f877",
+      "StackId": "arn:aws:cloudformation:us-east-1:714338498966:stack/amplify-flightmetrics-dev-4f877/05235920-b881-11f0-a171-12be974b2c81",
+      "AmplifyAppId": "d26q3adf4m7oy7"
+    },
+    "categories": {
+      "auth": {
+        "flightmetrics8a4d7507": {}
+      },
+      "api": {
+        "flightmetrics": {}
+      }
+    }
+  }
+}

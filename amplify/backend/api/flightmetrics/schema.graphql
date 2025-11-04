@@ -1,0 +1,23 @@
+type Flight @model @auth(rules: [{allow: owner}]) {
+  id: ID!
+  flightNumber: String!
+  departure: String!
+  destination: String!
+  date: AWSDateTime!
+  duration: Float!
+  fuelUsed: Float!
+  distance: Float!
+  maintenanceStatus: String!
+  notes: String
+  owner: String
+}
+
+type Metric @model @auth(rules: [{allow: owner}]) {
+  id: ID!
+  month: String!
+  totalFlights: Int!
+  totalHours: Float!
+  totalFuel: Float!
+  averageEfficiency: Float!
+  owner: String
+}
