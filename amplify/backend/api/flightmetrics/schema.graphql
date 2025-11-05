@@ -9,7 +9,7 @@ type Flight @model @auth(rules: [{allow: owner}]) {
   distance: Float!
   maintenanceStatus: String!
   notes: String
-  owner: String
+  owner: String  # Amplify lo llena automáticamente
 }
 
 type Metric @model @auth(rules: [{allow: owner}]) {

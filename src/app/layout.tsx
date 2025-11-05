@@ -1,23 +1,31 @@
-import type { Metadata } from "next";
-import { Inter } from "next/font/google";
-import "./globals.css";
-import '@aws-amplify/ui-react/styles.css';
+// src/app/layout.tsx
+import type { Metadata } from 'next';
+import { Inter } from 'next/font/google';
+import './globals.css';
+import { AuthProvider } from '@/contexts/AuthContext';
+import { AmplifyProvider } from '@/components/providers/AmplifyProvider';
 
-const inter = Inter({ subsets: ["latin"] });
+const inter = Inter({ subsets: ['latin'] });
 
 export const metadata: Metadata = {
-  title: "FlightMetrics - Optimización Aeronáutica",
-  description: "Dashboard de eficiencia operativa para flotas aéreas",
+  title: 'FlightMetrics - Optimización Aeronáutica',
+  description: 'Sistema de optimización y análisis para operaciones aéreas',
 };
 
 export default function RootLayout({
   children,
-}: Readonly<{
+}: {
   children: React.ReactNode;
-}>) {
+}) {
   return (
     <html lang="es">
-      <body className={inter.className}>{children}</body>
+      <body className={inter.className}>
+        <AmplifyProvider>
+          <AuthProvider>
+            {children}
+          </AuthProvider>
+        </AmplifyProvider>
+      </body>
     </html>
   );
 }
